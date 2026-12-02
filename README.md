@@ -44,7 +44,7 @@ Rubric: Epic spoken aloud / Memorable / Fits final boss / Fresh. Total /20.
 | 3 | Sentence of Silence | 3 | 4 | 3 | 4 | 14 |
 | 3 | The Last Word | 3 | 5 | 4 | 4 | 16 |
 | 4 | The Drowned Verdict | 4 | 4 | 4 | 3 | 15 |
-| 4 | The Hollow Verdict | 4 | 4 | 3 | 3 | 15 |
+| 4 | The Hollow Verdict | 4 | 4 | 4 | 3 | 15 |
 | 4 | The Last Oath | 3 | 4 | 4 | 3 | 14 |
 | 4 | The Ninth Silence | 3 | 4 | 3 | 4 | 14 |
 
